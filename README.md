@@ -31,7 +31,7 @@
     <a href="https://www.youtube.com/@BrightNighter" >
       - @BrightNighter
     </a>
-    - Arcaea Fanmade/ArcCreate Charts
+    - Rhythm Game Charts
   </p>
 
   <p align="left" style="display:flex; align-items:center; gap:4px;">
