@@ -29,7 +29,7 @@
   <p align="left" style="display:flex; align-items:center; gap:4px;">
     <img src="https://cdn.simpleicons.org/youtube/FF0000" width="20" style="padding-right:4px;" />
     <a href="https://www.youtube.com/@BrightNighter" >
-      - @BrightNighter
+      - @bright.9th
     </a>
     - Rhythm Game Charts
   </p>
@@ -37,9 +37,9 @@
   <p align="left" style="display:flex; align-items:center; gap:4px;">
     <img src="https://cdn.simpleicons.org/youtube/FF0000" width="20" style="padding-right:4px;" />
     <a href="https://www.youtube.com/@bright9th" >
-      - @bright9th
+      - @bright.nighter
     </a>
-    - Game Dev
+    - Game Dev & Animation
   </p>
 
   <p align="left" style="display:flex; align-items:center; gap:4px;">
